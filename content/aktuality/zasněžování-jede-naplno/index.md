@@ -1,6 +1,6 @@
 ---
 name: Zasněžování jede naplno!
-date: 27-10-2026
+date: 27-11-2026
 image:
   image: whatsapp-image-2026-12-02-at-09.00.57-1-.jpeg
 ---
