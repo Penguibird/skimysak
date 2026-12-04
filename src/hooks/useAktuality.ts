@@ -31,6 +31,7 @@ export const getTextFromHtmlAst = (htmlAst: HTMLAst) => {
 
 }
 export const aktualityQuery = graphql`query Aktuality {
+  # , frontmatter: {date: {lte: "2026-01-01"}}
   allFile(filter: {absolutePath: {regex: "/content.*aktuality//"}}) {
     edges {
       node {
@@ -71,7 +72,7 @@ export const queryResultToAktualityArr = (qResult) => {
     return link
   }
   const edges = qResult?.allFile?.edges;
-
+const cutoff = new Date(2025, 5);
   const aktuality: Aktualita[] = edges
     .map((edge: any) => edge.node.childrenMarkdownRemark[0])
     .filter(Boolean)
@@ -91,6 +92,7 @@ export const queryResultToAktualityArr = (qResult) => {
         imageAlt: node.frontmatter.image?.imageAlt
       }
     }))
+    .filter((a: AktualitaWithDate) => a.date.getTime() > cutoff.getTime() )
     .sort((a: AktualitaWithDate, b: AktualitaWithDate) => a.date.getTime() - b.date.getTime())
     .reverse()
     .map(a => {

@@ -55,18 +55,25 @@ export default function Page(props) {
                     </tbody>
                     <thead>
                         <tr>
-                            <th colSpan={2}>Skupinová výuka</th>
+                            <th colSpan={2}>Skupinová výuka - 2 osoby</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
                             <td>1&nbsp;výuková hodina</td>
-                            <td className="align-right ">  1 700 Kč / 2 osoby</td>
+                            <td className="align-right ">  1 700 Kč </td>
                         </tr>
                         <tr>
                             <td>2&nbsp;výukové hodiny</td>
-                            <td className="align-right " > 3 200 Kč / 2 osoby</td>
+                            <td className="align-right " > 3 200 Kč </td>
                         </tr>
+                    </tbody>
+                    <thead>
+                        <tr>
+                            <th colSpan={2}>Skupinová výuka - 3 osoby</th>
+                        </tr>
+                    </thead>
+                    <tbody>
                         <tr>
                             <td>1&nbsp;výuková hodina</td>
                             <td className="align-right ">  1 750 Kč / 3 osoby</td>
