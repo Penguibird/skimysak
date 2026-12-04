@@ -41,31 +41,39 @@ export default function Page(props) {
                     </thead>
                     <tbody>
                         <tr>
-                            <td>1&nbsp;lekce</td>
-                            <td className="align-right ">  950 Kč</td>
+                            <td>1&nbsp;výuková hodina</td>
+                            <td className="align-right ">  1 050 Kč</td>
                         </tr>
                         <tr>
-                            <td>2 lekce</td>
-                            <td className="align-right " >1 800 Kč</td>
+                            <td>2&nbsp;výukové hodiny</td>
+                            <td className="align-right " > 2 000 Kč</td>
                         </tr>
                         <tr>
-                            <td>Každá další lekce</td>
-                            <td className="align-right " >900 Kč</td>
+                            <td>Každá další výuková hodina</td>
+                            <td className="align-right " >950 Kč</td>
                         </tr>
                     </tbody>
                     <thead>
                         <tr>
-                            <th colSpan={2}>Skupinová výuka  2-3 osoby</th>
+                            <th colSpan={2}>Skupinová výuka</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
-                            <td>1&nbsp;lekce</td>
-                            <td className="align-right ">  750 Kč</td>
+                            <td>1&nbsp;výuková hodina</td>
+                            <td className="align-right ">  1 700 Kč / 2 osoby</td>
                         </tr>
                         <tr>
-                            <td>2 lekce</td>
-                            <td className="align-right " >1 400 Kč</td>
+                            <td>2&nbsp;výukové hodiny</td>
+                            <td className="align-right " > 3 200 Kč / 2 osoby</td>
+                        </tr>
+                        <tr>
+                            <td>1&nbsp;výuková hodina</td>
+                            <td className="align-right ">  1 750 Kč / 3 osoby</td>
+                        </tr>
+                        <tr>
+                            <td>2&nbsp;výukové hodiny</td>
+                            <td className="align-right " > 3 300 Kč / 3 osoby</td>
                         </tr>
                     </tbody>
                 </table>
