@@ -76,11 +76,11 @@ export default function Page(props) {
                     <tbody>
                         <tr>
                             <td>1&nbsp;výuková hodina</td>
-                            <td className="align-right ">  1 750 Kč / 3 osoby</td>
+                            <td className="align-right ">  2100 Kč</td>
                         </tr>
                         <tr>
                             <td>2&nbsp;výukové hodiny</td>
-                            <td className="align-right " > 3 300 Kč / 3 osoby</td>
+                            <td className="align-right " > 3 900 Kč</td>
                         </tr>
                     </tbody>
                 </table>
