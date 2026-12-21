@@ -44,6 +44,24 @@ export default function Page(props) {
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen>
                         </iframe>
                     </div>
+                    <div className="kamera-wrapper">
+                        <h2>Myšák sjezdovka Family I</h2>
+                        <iframe
+                            // width="560" height="315"
+                            src="https://www.youtube.com/embed/kWPK6L75c2Q"
+                            frameBorder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen>
+                        </iframe>
+                    </div>
+                    <div className="kamera-wrapper">
+                        <h2>Myšák sjezdovka Family II</h2>
+                        <iframe
+                            // width="560" height="315"
+                            src="https://www.youtube.com/embed/Ic6GR1ITbnY"
+                            frameBorder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen>
+                        </iframe>
+                    </div>
                 </section>
             </section>
         </main>
